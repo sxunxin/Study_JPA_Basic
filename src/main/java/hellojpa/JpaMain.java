@@ -1,5 +1,7 @@
 package hellojpa;
 
+import java.util.List;
+
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.EntityTransaction;
@@ -16,8 +18,12 @@ public class JpaMain {
         tx.begin();
 
         try {
-            Member finMember = em.find(Member.class, 2L);
-            em.remove(finMember);
+            List<Member> result = em.createQuery("select m from Member as m", Member.class)
+                .getResultList();
+
+            for (Member member : result) {
+                System.out.println("member.name = " + member.getName());
+            }
 
             tx.commit();
         } catch (Exception e) {
