@@ -1,0 +1,14 @@
+{
+  "name": "jpa-basic",
+  "image": "mcr.microsoft.com/devcontainers/java:25",
+  "forwardPorts": [8082],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vscjava.vscode-gradle",
+        "k--kato.intellij-idea-keybindings"
+      ]
+    }
+  }
+}
