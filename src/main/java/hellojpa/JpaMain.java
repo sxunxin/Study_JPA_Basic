@@ -16,11 +16,8 @@ public class JpaMain {
         tx.begin();
 
         try {
-            Member member = new Member();
-            member.setId(2L);
-            member.setName("HelloB");
-
-            em.persist(member);
+            Member finMember = em.find(Member.class, 2L);
+            em.remove(finMember);
 
             tx.commit();
         } catch (Exception e) {
