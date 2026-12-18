@@ -41,8 +41,7 @@ java -cp h2-2.5.252.jar org.h2.tools.Server -web -webAllowOthers -tcp
 
 - H2 콘솔: `http://localhost:8082` (Codespaces에서는 PORTS 탭의 8082 포트 주소로 접속)
 - JDBC URL: `jdbc:h2:tcp://localhost/~/jpabasic`
-- 3장: `src/main/java`의 `hellojpa.JpaMain`을 `main()`으로 실행
-- 4장부터: `src/test/java`의 테스트 코드로 실행
+- `src/test/java`의 테스트 코드로 실행
 
 ```bash
 ./gradlew test
